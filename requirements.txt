@@ -3,3 +3,4 @@ plotly
 pandas
 numpy
 scikit-learn
+opencv-contrib-python-headless
